@@ -1,0 +1,60 @@
+.filter-bar {
+  margin-bottom: 28px;
+}
+
+.filter-bar__search {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--surface);
+  color: var(--ink);
+  margin-bottom: 14px;
+}
+
+.filter-bar__search:focus {
+  outline: none;
+  border-color: var(--teal);
+}
+
+.filter-bar__row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.filter-bar__label {
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-right: 4px;
+  width: 50px;
+  flex-shrink: 0;
+}
+
+.filter-bar__chip {
+  font-size: 0.8rem;
+  padding: 5px 12px;
+  border-radius: 100px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink-soft);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+}
+
+.filter-bar__chip:hover {
+  border-color: var(--teal);
+}
+
+.filter-bar__chip--active {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: #fff;
+}

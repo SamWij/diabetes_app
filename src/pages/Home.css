@@ -1,0 +1,84 @@
+.home {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 48px 24px 80px;
+}
+
+.home__hero {
+  margin-bottom: 48px;
+}
+
+.home__eyebrow {
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--rust);
+  margin: 0 0 16px;
+}
+
+.home__heading {
+  font-size: 2.15rem;
+  line-height: 1.25;
+  margin: 0 0 20px;
+  color: var(--ink);
+  max-width: 30ch;
+}
+
+.home__rule {
+  width: 56px;
+  height: 3px;
+  background: var(--teal);
+  margin: 0 0 22px;
+}
+
+.home__lede {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  max-width: 58ch;
+  margin: 0;
+}
+
+.home__featured {
+  border-top: 1px solid var(--border);
+  padding-top: 32px;
+}
+
+.home__featured-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.home__featured-header h2 {
+  font-size: 1.3rem;
+  margin: 0;
+}
+
+.home__featured-link {
+  font-size: 0.85rem;
+  color: var(--rust);
+  text-decoration: none;
+}
+
+.home__featured-link:hover {
+  text-decoration: underline;
+}
+
+.home__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+@media (max-width: 640px) {
+  .home__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home__heading {
+    font-size: 1.6rem;
+  }
+}
